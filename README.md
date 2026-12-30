@@ -29,7 +29,10 @@ The missing high-performance data collector between DNS servers and your SIEM/ob
 
 ## Used by
 
-- **[nip.io](https://nip.io) / [sslip.io](https://sslip.io)** — Consolidates DNS logs from 3 nameservers into ClickHouse at **45,000 DNS queries/s** (12h average) with GeoIP ASN lookup (`transforms.geoip.mmdb-asn-file`), using **<5% CPU** and **1.4 GB RAM** on a 4-core VM (`Intel Xeon D-1736NT @ 2.70GHz`, consumer SSDs in ZFS RAIDZ2). Required tuning ClickHouse `buffer-size: 50000` (default `100` dropped ~90% of records). ([Production report #1396](https://github.com/dmachard/DNS-collector/issues/1396))
+- **[nip.io](https://nip.io) / [sslip.io](https://sslip.io)**
+- **A major European telecom operator**
+
+See [ADOPTERS.md](ADOPTERS.md) and the [Adopters & Case Studies](docs/adopters.md) page for details.
 
 ## 🚀 Quick Start
 

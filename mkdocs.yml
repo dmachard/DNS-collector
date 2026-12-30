@@ -59,6 +59,7 @@ markdown_extensions:
 
 nav:
   - Home: index.md
+  - Adopters: adopters.md
   - Get Started:
       - Installation: installation.md
       - Configuration: configuration.md
