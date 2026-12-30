@@ -14,6 +14,6 @@ graph TD
         DNS3["DNS Server 3"] -->|DNStap over TCP/TLS| CDC
     end
     subgraph Central_Monitoring_Stack ["Central Monitoring & Processing"]
-        CDC --> Dest["Clickhouse / Elasticsearch / Loki / Sinks"]
+        CDC --> Dest["ClickHouse / Elasticsearch / Loki / Sinks"]
     end
 ```

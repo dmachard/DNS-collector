@@ -43,7 +43,7 @@ Options:
 
 
 * `histogram-metrics-enabled` (boolean)
-  > compute histogram for qnames length, latencies, queries and replies size repartition
+  > compute histogram for qnames length, latencies, queries and replies size distribution
 
 * `requesters-metrics-enabled` (boolean)
   > enable or disable requesters metrics and Top N (default: true)
@@ -172,7 +172,7 @@ See the [full list of metrics](./../metrics.txt).
 | dnscollector_total_requesters_lru               | Total number of DNS clients most recently observed per stream identity.
 | dnscollector_total_domains_lru                  | Total number of domains most recently observed per stream identity
 | dnscollector_total_noerror_domains_lru          | Total number of noerror domains most recently observed per stream identity
-| dnscollector_total_servfail_domains_lru         | Total number of serverfail domains most recently observed per stream identity
+| dnscollector_total_servfail_domains_lru         | Total number of servfail domains most recently observed per stream identity
 | dnscollector_total_nonexistent_domains_lru      | Total number of NX domains most recently observed per stream identity
 | dnscollector_dnsmessages_total                  | Counter of total of DNS messages
 | dnscollector_queries_total                      | Counter of total of queries

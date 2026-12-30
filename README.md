@@ -85,7 +85,6 @@ Run the collector:
 Contributions are welcome!
 Check out:
 - [Contribution Guide](CONTRIBUTING.md)
-- [Architecture Guide](docs/architecture.md)
 - [Development Guide](docs/development.md)
 
 ## 🧰 Related Projects:

@@ -30,15 +30,15 @@ hide:
   </div>
   <a href="collectors/" class="feature-box" style="text-decoration: none; color: inherit; display: block;">
     <h3>Collectors & Loggers</h3>
-    <p>Ingest from DNStap, Live PCAP, BIND, PowerDNS, or Unbound. Send outputs to syslog, Fluentd, Kafka, Elasticsearch, Prometheus, Clickhouse, and more.</p>
+    <p>Ingest from DNStap, Live PCAP, BIND, PowerDNS, or Unbound. Send outputs to syslog, Fluentd, Kafka, Elasticsearch, Prometheus, ClickHouse, and more.</p>
   </a>
   <a href="transformers/" class="feature-box" style="text-decoration: none; color: inherit; display: block;">
     <h3>Rich Transformations</h3>
-    <p>Perform user privacy masking, GeoIP enriches, traffic prediction, suspicious activity detection, filtering, and custom metadata injection.</p>
+    <p>Perform user privacy masking, GeoIP enrichment, traffic prediction, suspicious activity detection, filtering, and custom metadata injection.</p>
   </a>
   <a href="formats/" class="feature-box" style="text-decoration: none; color: inherit; display: block;">
     <h3>Multiple Formats</h3>
-    <p>Natively support plain text, JSON lines, PCAP format, Jinja2 templating, and binary streams to fit any workflow.</p>
+    <p>Natively supports plain text, JSON lines, PCAP format, Jinja2 templating, and binary streams to fit any workflow.</p>
   </a>
   <a href="performance/tuning/" class="feature-box" style="text-decoration: none; color: inherit; display: block;">
     <h3>High Throughput & Tuning</h3>

@@ -40,7 +40,7 @@ Ingesting DNS records into high-performance analytical databases.
 
 | Logger | Status | Capabilities |
 |--------|--------|--------------|
-| [ClickHouse](loggers/logger_clickhouse.md) | Beta support | • High-performance columnar database ingestion for large-scale analytics |
+| [ClickHouse](loggers/logger_clickhouse.md) | Production ready | • High-performance columnar database ingestion for large-scale analytics |
 | [InfluxDB](loggers/logger_influxdb.md) | Beta support | • Ingests DNS metrics and logs into InfluxDB v1.x/v2.x databases |
 
 ### Log Aggregation Platforms
