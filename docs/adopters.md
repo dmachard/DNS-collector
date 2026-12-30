@@ -4,7 +4,7 @@ Organizations and services using **DNS-collector** in production. Want to be lis
 
 > Note: Adopters list is kept in chronological order.
 
-* [nip.io](https://nip.io) / [sslip.io](https://sslip.io) uses DNS-collector in production to consolidate DNS logs from 3 nameservers into ClickHouse.
+* [nip.io](https://nip.io) / [sslip.io](https://github.com/cunnie/sslip.io) uses DNS-collector in production to consolidate DNS logs from 3 nameservers into ClickHouse.
 * A major European telecom operator uses DNS-collector in production to collect internal network DNS logs and forward them to its SIEM.
 
 ---

@@ -29,10 +29,10 @@ The missing high-performance data collector between DNS servers and your SIEM/ob
 
 ## Used by
 
-- **[nip.io](https://nip.io) / [sslip.io](https://sslip.io)**
-- **A major European telecom operator**
+See [ADOPTERS.md](ADOPTERS.md) for more details.
 
-See [ADOPTERS.md](ADOPTERS.md) and the [Adopters & Case Studies](docs/adopters.md) page for details.
+- **A major European telecom operator**
+- **[nip.io](https://nip.io) / [sslip.io](https://github.com/cunnie/sslip.io)**
 
 ## 🚀 Quick Start
 
