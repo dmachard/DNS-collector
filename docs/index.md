@@ -67,6 +67,18 @@ hide:
   </a>
 </div>
 
+<h2 style="margin-top: 4rem; margin-bottom: 1.5rem;">Used by</h2>
+
+<div class="feature-box">
+  <h3 style="margin-top: 0;"><a href="https://nip.io" target="_blank" style="color: inherit; text-decoration: none;">nip.io</a> / <a href="https://sslip.io" target="_blank" style="color: inherit; text-decoration: none;">sslip.io</a></h3>
+  <p style="font-style: italic; margin-bottom: 0.75rem;">"For years I've been looking for a solution to consolidate the logs on one machine, and DNS-collector was the key."</p>
+  <p style="font-size: 0.9rem; line-height: 1.6; opacity: 0.9;">
+    Aggregates 3 nameservers into ClickHouse at <strong>45,000 DNS queries/s</strong> (12h average) with GeoIP ASN lookup enabled (<code>transforms.geoip.mmdb-asn-file</code>), using <strong>&lt;5% CPU</strong> and <strong>1.4 GB RAM</strong> on a 4-core Proxmox VM (<code>Intel Xeon D-1736NT @ 2.70GHz</code>, consumer SSDs in ZFS RAIDZ2). Tuned with ClickHouse <code>buffer-size: 50000</code> (default <code>100</code> dropped ~90% of records).
+    <br>
+    <a href="https://github.com/dmachard/DNS-collector/issues/1396" target="_blank" style="text-decoration: underline;">See issue #1396</a>
+  </p>
+</div>
+
 <h2 style="margin-top: 4rem; margin-bottom: 1.5rem;">More DNS tools?</h2>
 
 <div class="grid-2-cols" style="margin-top: 1rem;">
