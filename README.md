@@ -27,6 +27,13 @@ The missing high-performance data collector between DNS servers and your SIEM/ob
 - **Production ready**: Used in real networks, tested with major DNS servers
 - **Enhanced DNStap**: TLS encryption, compression, and more metadata capabilities
 
+## Used by
+
+See [docs/adopters.md](docs/adopters.md) for more details.
+
+- **A major European telecom operator**
+- **[nip.io](https://nip.io) / [sslip.io](https://github.com/cunnie/sslip.io)**
+
 ## 🚀 Quick Start
 
 Download the [latest release](https://github.com/dmachard/DNS-collector/releases) and create a simple [`config.yml`](config.yml) pipeline:
@@ -78,7 +85,6 @@ Run the collector:
 Contributions are welcome!
 Check out:
 - [Contribution Guide](CONTRIBUTING.md)
-- [Architecture Guide](docs/architecture.md)
 - [Development Guide](docs/development.md)
 
 ## 🧰 Related Projects:

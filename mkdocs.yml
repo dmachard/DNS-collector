@@ -59,6 +59,7 @@ markdown_extensions:
 
 nav:
   - Home: index.md
+  - Adopters: adopters.md
   - Get Started:
       - Installation: installation.md
       - Configuration: configuration.md
@@ -128,7 +129,7 @@ nav:
           - StatsD: loggers/logger_statsd.md
           - REST API: loggers/logger_restapi.md
       - Big Data & Analytics:
-          - Clickhouse: loggers/logger_clickhouse.md
+          - ClickHouse: loggers/logger_clickhouse.md
           - InfluxDB: loggers/logger_influxdb.md
       - Log Aggregation:
           - Loki: loggers/logger_loki.md
@@ -157,6 +158,7 @@ nav:
           - Memory & GC (GOMEMLIMIT): performance/memory.md
           - Collector Optimization: performance/collectors.md
       - Telemetry & Metrics: performance/metrics.md
+      - Benchmarks: performance/benchmarks.md
   - For Developers:
       - Development Setup: development.md
       - How-to Guides:

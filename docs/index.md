@@ -30,15 +30,15 @@ hide:
   </div>
   <a href="collectors/" class="feature-box" style="text-decoration: none; color: inherit; display: block;">
     <h3>Collectors & Loggers</h3>
-    <p>Ingest from DNStap, Live PCAP, BIND, PowerDNS, or Unbound. Send outputs to syslog, Fluentd, Kafka, Elasticsearch, Prometheus, Clickhouse, and more.</p>
+    <p>Ingest from DNStap, Live PCAP, BIND, PowerDNS, or Unbound. Send outputs to syslog, Fluentd, Kafka, Elasticsearch, Prometheus, ClickHouse, and more.</p>
   </a>
   <a href="transformers/" class="feature-box" style="text-decoration: none; color: inherit; display: block;">
     <h3>Rich Transformations</h3>
-    <p>Perform user privacy masking, GeoIP enriches, traffic prediction, suspicious activity detection, filtering, and custom metadata injection.</p>
+    <p>Perform user privacy masking, GeoIP enrichment, traffic prediction, suspicious activity detection, filtering, and custom metadata injection.</p>
   </a>
   <a href="formats/" class="feature-box" style="text-decoration: none; color: inherit; display: block;">
     <h3>Multiple Formats</h3>
-    <p>Natively support plain text, JSON lines, PCAP format, Jinja2 templating, and binary streams to fit any workflow.</p>
+    <p>Natively supports plain text, JSON lines, PCAP format, Jinja2 templating, and binary streams to fit any workflow.</p>
   </a>
   <a href="performance/tuning/" class="feature-box" style="text-decoration: none; color: inherit; display: block;">
     <h3>High Throughput & Tuning</h3>
@@ -65,6 +65,17 @@ hide:
     <h3>Transformers</h3>
     <p>Add filters, privacy masking, and threat intelligence enrichments.</p>
   </a>
+</div>
+
+<h2 style="margin-top: 4rem; margin-bottom: 1.5rem;">Used by</h2>
+
+<div class="feature-box">
+  <h3 style="margin-top: 0;"><a href="adopters/" style="color: inherit; text-decoration: none;">nip.io / sslip.io</a></h3>
+  <p style="font-style: italic; margin-bottom: 0.5rem;">"For years I've been looking for a solution to consolidate the logs on one machine, and DNS-collector was the key."</p>
+  <p style="font-size: 0.9rem; opacity: 0.85;">
+    Consolidates DNS logs from 3 nameservers into ClickHouse in production (~45k QPS).
+    <a href="adopters/" style="text-decoration: underline;">See adopters &amp; case study →</a>
+  </p>
 </div>
 
 <h2 style="margin-top: 4rem; margin-bottom: 1.5rem;">More DNS tools?</h2>

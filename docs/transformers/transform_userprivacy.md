@@ -3,13 +3,13 @@
 Use this feature to protect user privacy. This feature can be used to anonymize all IP queries and reduce all qnames to second level.
 For example:
 
-- QueryIP 8.8.8.8 will be replaced by 8.8.0.0. IP-Addresses are anonymities by zeroing the host-part of an address.
+- QueryIP 8.8.8.8 will be replaced by 8.8.0.0. IP-Addresses are anonymized by zeroing the host-part of an address.
 - Qname mail.google.com be replaced by google.com
 
 Options:
 
 * `anonymize-ip` (boolean)
-  > enable or disable anomymiser ip
+  > enable or disable anonymizer ip
 
 * `anonymize-v4bits` (string)
   > summarize IPv4 down to the /integer level, default is `/16`

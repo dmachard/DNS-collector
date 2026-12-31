@@ -15,7 +15,7 @@
 
 
 * `overwrite-dns-port-pcap` (bool)
-  > tThis option is used only with the `pcap` output mode.
+  > This option is used only with the `pcap` output mode.
   > It replaces the destination port with 53, ensuring no distinction between DoT, DoH, and DoQ.
 
 **Default configuration**:
