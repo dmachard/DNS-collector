@@ -9,9 +9,9 @@ require (
 	github.com/creasty/defaults v1.11.1
 	github.com/dmachard/go-clientsyslog v1.0.4
 	github.com/dmachard/go-dnstap-protobuf v1.4.1
-	github.com/dmachard/go-framestream v1.8.1
+	github.com/dmachard/go-framestream v1.8.2
 	github.com/dmachard/go-logger v1.2.0
-	github.com/dmachard/go-netutils v1.9.4
+	github.com/dmachard/go-netutils v1.9.5
 	github.com/dmachard/go-powerdns-protobuf v1.7.0
 	github.com/dmachard/go-topmap v1.0.3
 	github.com/eclipse/paho.mqtt.golang v1.5.2
