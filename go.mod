@@ -6,7 +6,7 @@ require (
 	github.com/IBM/fluent-forward-go v0.5.0
 	github.com/IBM/sarama v1.62.0
 	github.com/cilium/ebpf v0.22.0
-	github.com/creasty/defaults v1.11.0
+	github.com/creasty/defaults v1.11.1
 	github.com/dmachard/go-clientsyslog v1.0.4
 	github.com/dmachard/go-dnstap-protobuf v1.4.1
 	github.com/dmachard/go-framestream v1.8.1
@@ -18,7 +18,7 @@ require (
 	github.com/farsightsec/golang-framestream v0.3.0
 	github.com/flosch/pongo2 v0.0.0-20200913210552-0d938eb266f3
 	github.com/fsnotify/fsnotify v1.10.1
-	github.com/go-viper/mapstructure/v2 v2.5.0
+	github.com/go-viper/mapstructure/v2 v2.6.0
 	github.com/gogo/protobuf v1.3.2
 	github.com/golang/snappy v1.0.0
 	github.com/google/gopacket v1.1.19
@@ -28,8 +28,8 @@ require (
 	github.com/hashicorp/golang-lru/v2 v2.0.7
 	github.com/hpcloud/tail v1.0.0
 	github.com/influxdata/influxdb-client-go v1.4.0
-	github.com/klauspost/compress v1.20.5
-	github.com/miekg/dns v1.1.73
+	github.com/klauspost/compress v1.21.0
+	github.com/miekg/dns v1.1.74
 	github.com/natefinch/lumberjack v2.0.0+incompatible
 	github.com/nsqio/go-nsq v1.1.0
 	github.com/oschwald/maxminddb-golang v1.13.1
